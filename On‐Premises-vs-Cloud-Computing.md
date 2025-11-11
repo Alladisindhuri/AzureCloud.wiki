@@ -52,4 +52,4 @@ Cloud Computing delivers computing services—including servers, storage, databa
 
 * Internet Dependency: Requires stable internet connectivity for optimal performance.
 
-* Compliance Considerations: Organizations must ensure providers comply with applicable data protection and privacy regulations (e.g., GDPR, HIPAA).
+* Compliance Considerations: Organizations must ensure providers comply with applicable data protection and privacy regulations.
