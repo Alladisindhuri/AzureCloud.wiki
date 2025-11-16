@@ -147,3 +147,6 @@ An Azure resource group is a container for organizing related Azure resources li
 8. we have created two resource groups Flipkart_compute and Flipkart_network.
 
 <img width="1906" height="857" alt="image" src="https://github.com/user-attachments/assets/d1c5c32d-13aa-4794-9d8c-f2da50941a06" />
+
+<img width="1892" height="877" alt="image" src="https://github.com/user-attachments/assets/0b59ee4f-325b-42a1-9b99-253201acf9f5" />
+
