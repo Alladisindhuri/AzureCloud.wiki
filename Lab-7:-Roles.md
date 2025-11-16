@@ -1,7 +1,7 @@
 # Roles
 In Azure, roles define what actions a user, group, or service principal can perform on a resource. Azure uses Role-Based Access Control (RBAC) to manage permissions efficiently.
 
-Steps to Assign roles to groups:
+## Steps to Assign roles to groups:
 
 1. Sign in to Azure Portal
 
