@@ -1,3 +1,4 @@
+# Tenant and difference between Region vs AZ vs FD
 ## Tenant
 * A tenant in Azure represents a dedicated and trusted instance of Azure Active Directory (Azure AD) that your organization receives when it signs up for Microsoft cloud services (like Azure, Microsoft 365, or Dynamics 365).
 
