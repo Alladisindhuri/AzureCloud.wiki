@@ -1,6 +1,7 @@
 # Creation of Network Security Group and attaching it to subnet 
 
-## Network Security Group: An Azure Network Security Group (NSG) is a security feature that filters network traffic to and from Azure resources in an Azure virtual network by using security rules. NSGs can be associated with a subnet or a virtual machine's network interface, and they use rules to allow or deny inbound and outbound traffic based on criteria like IP address, port, and protocol.
+## Network Security Group
+An Azure Network Security Group (NSG) is a security feature that filters network traffic to and from Azure resources in an Azure virtual network by using security rules. NSGs can be associated with a subnet or a virtual machine's network interface, and they use rules to allow or deny inbound and outbound traffic based on criteria like IP address, port, and protocol.
 
 
 ## Steps to Create Network Security Group in Azure
