@@ -1,5 +1,19 @@
 # Adding rules in Network Security Group in Azure
 
+## Network Security Group Rules
+* **Security Rules:** NSGs contain rules that define what traffic is allowed or denied. Each rule has a priority, and the first matching rule is applied.
+* **Inbound vs. Outbound:** You can create both inbound rules (for traffic coming into a resource) and outbound rules (for traffic going out).
+* **Association:** An NSG can be associated with a virtual machine's network interface, or with an entire subnet.
+* **Filtering:** Rules filter traffic based on a combination of source/destination IP address, port, and protocol.
+* **Default Rules:** Azure provides default rules that apply when an NSG is created. 
+* In Azure, NSG allows all the traffic in that particular Vnet(eg: hub_Vnet(172.16.0.0/16: all the traffic in this range can communicate with each other in this range)
+* If there is a conflicting rule, the rule which has higher priority will execute first.
+
+### Key use cases
+* **Network Isolation:** NSGs are used to control traffic flow between virtual networks, subnets, and resources.
+* **Security:** They act as a basic firewall for your Azure resources, protecting them from unauthorized access.
+* **Compliance:** You can configure NSGs to meet specific organizational security policies for network access
+
 ## Steps to add Rules in NSG
 1. Inbound
 2. Outbound
