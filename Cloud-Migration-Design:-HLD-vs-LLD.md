@@ -1,59 +1,80 @@
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>#Cloud Migration Design: HLD vs LLD</p>
-<p>📘 Introduction</p>
-<p>In any cloud migration project, design documentation is critical for clarity, governance, and successful execution. We distinguish between <strong>High-Level Design (HLD)</strong> and <strong>Low-Level Design (LLD)</strong>.<br/>
-This document explains both, their differences, and how they apply in cloud migration.</p>
-<p></p>
-<p>🏗 High-Level Design (HLD)</p>
-<p>HLD provides the <strong>blueprint</strong> of the migration. It focuses on <em>architecture, strategy, and alignment with business goals</em>.</p>
-<p>Purpose</p>
-<ul><li>Define migration objectives (scalability, cost optimization, security).</li>
-<li>Provide a clear architectural vision.</li>
-<li>Align stakeholders on scope and approach.</li>
-</ul>
-<p>Key Components</p>
-<ul><li>Target cloud architecture (single-cloud, hybrid, or multi-cloud).</li>
-<li>Network topology (VPCs, subnets, peering).</li>
-<li>Identity & access model (IAM hierarchy, roles).</li>
-<li>Service mapping (on-prem workloads → cloud services).</li>
-</ul>
-<p>Audience</p>
-<ul><li>Cloud architects</li>
-<li>Project managers</li>
-<li>Stakeholders</li>
-</ul>
-<p></p>
-## <p>⚙️ Low-Level Design (LLD)</p>
-<p>LLD translates the HLD into <strong>technical specifications and implementation steps</strong>. It is the construction manual for engineers.</p>
-<p>Purpose</p>
-<ul><li>Provide exact technical details for deployment.</li>
-<li>Ensure reproducibility and compliance.</li>
-<li>Serve as a reference for troubleshooting and audits.</li>
-</ul>
-<p>Key Components</p>
-<ul><li>CIDR ranges, firewall/security list rules, routing tables.</li>
-<li>VM instance types, storage tiers, autoscaling policies.</li>
-<li>IAM roles, policies, and least-privilege assignments.</li>
-<li>Step-by-step migration runbooks (CLI commands, Terraform scripts).</li>
-</ul>
-<p>Audience</p>
-<ul><li>Cloud engineers</li>
-<li>DevOps teams</li>
-<li>Administrators</li>
-</ul>
-<p></p>
+# Cloud Migration Design: HLD vs LLD
+## Introduction
+In cloud migration projects, design documentation is critical for clarity, governance, and successful execution. This guide explains the difference between **High-Level Design (HLD)** and **Low-Level Design (LLD)**, their roles, and who prepares each.
 
-<p></p>
-<p>⚠️ Best Practices</p>
-<ul><li>Always <strong>create HLD first</strong>, then refine into LLD.</li>
-<li>Maintain traceability between HLD and LLD.</li>
-<li>Use diagrams in HLD and detailed runbooks in LLD.</li>
-<li>Review both documents regularly to ensure alignment with evolving cloud services.</li>
-</ul>
-<p></p>
-<p>📌 Conclusion</p>
-<p>Think of <strong>HLD as the migration blueprint</strong> and <strong>LLD as the construction manual</strong>. Both are essential for a successful cloud migration.<br/>
-By documenting them clearly, we enable governance, reduce risks, and empower teams to execute migrations with confidence.</p>
-<p></p>
-<p>This is now <strong>Wiki-ready</strong>: structured, concise, and professional, with you as the author.</p>
-<p>Would you like me to also create a <strong>template skeleton</strong> (with empty sections) so your team can reuse it for future migrations, filling in details project by project?</p>
-<!--EndFragment --></BODY></HTML>
+## High-Level Design (HLD)
+
+### Purpose
+- Define migration objectives such as scalability, cost optimization, and security.
+- Provide a clear architectural vision.
+- Align stakeholders on scope and approach.
+
+### Key Components
+- Target cloud architecture (single-cloud, hybrid, or multi-cloud).
+- Network topology (VPCs, subnets, peering).
+- Identity & access model (IAM hierarchy, roles).
+- Service mapping (on-prem workloads → cloud services).
+
+### Prepared By
+- Cloud/Enterprise Architects
+- Solution Architects
+- Reviewed by Project/Program Managers
+
+### Audience
+- Architects
+- Project Managers
+- Stakeholders
+
+### Output
+- Architecture diagrams
+- Migration roadmap
+- Governance principles
+- Service mapping documentation
+
+## Low-Level Design (LLD)
+
+### Purpose
+- Translate HLD into technical specifications and implementation steps.
+- Ensure reproducibility and compliance.
+- Serve as a reference for deployment and troubleshooting.
+
+### Key Components
+- CIDR ranges, firewall/security list rules, routing tables.
+- VM instance types, storage tiers, autoscaling policies.
+- IAM roles, policies, and least-privilege assignments.
+- Step-by-step runbooks (CLI commands, Terraform scripts).
+
+### Prepared By
+- Cloud Engineers / DevOps Specialists
+- System Administrators
+- Network Engineers
+
+### Audience
+- Engineers
+- DevOps teams
+- Administrators
+
+### Output
+- Configuration files
+- Infrastructure-as-code scripts
+- Deployment runbooks
+- Detailed technical specs
+
+## HLD vs LLD Comparison
+
+| Aspect              | HLD (High-Level Design) | LLD (Low-Level Design) |
+|---------------------|--------------------------|-------------------------|
+| **Focus**           | Architecture & strategy | Technical implementation |
+| **Detail Level**    | Abstract, conceptual    | Concrete, step-by-step   |
+| **Audience**        | Architects, managers    | Engineers, DevOps        |
+| **Output**          | Diagrams, architecture docs | Config files, scripts, runbooks |
+| **Purpose**         | Align vision & goals    | Execute migration safely |
+
+## Best Practices
+- Always create **HLD first**, then refine into **LLD**.
+- Maintain traceability between HLD and LLD.
+- Use diagrams in HLD and detailed runbooks in LLD.
+- Review both documents regularly to ensure alignment with evolving cloud services.
+
+## Conclusion
+Think of **HLD as the migration blueprint** and **LLD as the construction manual**. Both are essential for a successful cloud migration. Clear documentation empowers teams, reduces risk, and ensures smooth execution.
