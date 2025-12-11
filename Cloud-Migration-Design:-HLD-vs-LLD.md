@@ -1,4 +1,4 @@
-# <HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Cloud Migration Design: HLD vs LLD</p>
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>#Cloud Migration Design: HLD vs LLD</p>
 <p>📘 Introduction</p>
 <p>In any cloud migration project, design documentation is critical for clarity, governance, and successful execution. We distinguish between <strong>High-Level Design (HLD)</strong> and <strong>Low-Level Design (LLD)</strong>.<br/>
 This document explains both, their differences, and how they apply in cloud migration.</p>
