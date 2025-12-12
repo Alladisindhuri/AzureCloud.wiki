@@ -52,5 +52,22 @@
 
 <img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/61fafd4c-f984-473c-96fc-e2073e69cc0f" />
 
-8. 
+8.  Click on Tags. enter tags. Click on Review and Create. Then Click on create.
 
+<img width="1905" height="821" alt="image" src="https://github.com/user-attachments/assets/dd7c32fa-4804-405c-b78b-403309346442" />
+
+
+<img width="1887" height="820" alt="image" src="https://github.com/user-attachments/assets/44627121-3f6a-4482-9138-ab5e55f159bb" />
+
+
+<img width="1918" height="873" alt="image" src="https://github.com/user-attachments/assets/ccd18201-179f-414a-8d28-7cc502166546" />
+
+<img width="1551" height="412" alt="image" src="https://github.com/user-attachments/assets/807249b8-2eb3-48ac-808e-cc8e250f2bd7" />
+
+
+Steps to login to Bastion Server in Putty
+
+1. Open Putty.
+2. Enter the public Ip in the host name. Open and enter username and password
+
+<img width="1290" height="999" alt="image" src="https://github.com/user-attachments/assets/4b383fd4-7c2e-4c00-a474-bff1b96d8f73" />
