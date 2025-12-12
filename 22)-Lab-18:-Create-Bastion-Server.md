@@ -31,4 +31,26 @@
 <img width="1914" height="867" alt="image" src="https://github.com/user-attachments/assets/78b88655-f393-4c65-8728-29bcaed85f1e" />
 
 
+5. In authentication type, select password. Provide username password.
+
+<img width="1915" height="874" alt="image" src="https://github.com/user-attachments/assets/6de7aa7d-655d-477f-9c25-74af28ed9de3" />
+
+<img width="1890" height="867" alt="image" src="https://github.com/user-attachments/assets/be8c1eb3-a174-4941-a82a-38d5daa93ad6" />
+
+<img width="1918" height="792" alt="image" src="https://github.com/user-attachments/assets/24277a8c-e175-478d-9367-00367fd6536b" />
+
+6. Click on Next. In networking, select virtual network(hub-vnet), subnety as hub-public-subnet,public ip, NIC Network security group. select checkbox true for Delete public ip and NIC when VMs are deleted.
+
+<img width="1891" height="880" alt="image" src="https://github.com/user-attachments/assets/81b53be6-d4a6-46bd-8471-6517578c73ac" />
+
+
+<img width="1908" height="843" alt="image" src="https://github.com/user-attachments/assets/b6053780-35ab-473f-8a90-251ef0abaf1a" />
+
+7. Click on next go to Monitoring page. Click on next
+
+<img width="1886" height="851" alt="image" src="https://github.com/user-attachments/assets/2bf700ec-0c04-492d-ae32-6784958045f2" />
+
+<img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/61fafd4c-f984-473c-96fc-e2073e69cc0f" />
+
+8. 
 
