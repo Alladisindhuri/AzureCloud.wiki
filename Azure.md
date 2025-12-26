@@ -1,3 +1,4 @@
+<!--
 # Azure Compute Gallery
 Azure Compute Gallery is a service designed to help you manage, structure, and share custom resources like VM images and VM applications at scale across your entire organization.
 
@@ -22,5 +23,7 @@ Azure Compute Gallery is a service designed to help you manage, structure, and s
 <img width="1515" height="868" alt="image" src="https://github.com/user-attachments/assets/7c339244-d180-4528-8154-319fe19447eb" />
 
 <img width="1500" height="866" alt="image" src="https://github.com/user-attachments/assets/50c94bee-fc18-4d13-aa3d-dd322e8912a1" />
+
+-->
 
 
