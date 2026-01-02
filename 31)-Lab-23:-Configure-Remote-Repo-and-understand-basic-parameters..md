@@ -21,9 +21,11 @@
 5. Select the local repository location.
 
 <img width="1875" height="963" alt="image" src="https://github.com/user-attachments/assets/c825a0c8-8298-4e17-8624-a1633d56cd2d" />
+
 <img width="1807" height="1017" alt="image" src="https://github.com/user-attachments/assets/077a109b-1c0a-4620-bdc8-49eb043c1fd4" />
 
 6. Click on open.
+
 <img width="1901" height="978" alt="image" src="https://github.com/user-attachments/assets/116ab10d-5c5a-4410-a7bd-7d88534e8120" />
 
 
