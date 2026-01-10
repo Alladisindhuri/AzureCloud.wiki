@@ -104,7 +104,28 @@ Create Provider.tf file
 <img width="1581" height="783" alt="image" src="https://github.com/user-attachments/assets/cd1f019e-9e52-4e0d-be56-8b1cf36a2d0e" />
 
 ## Creating Resource Group in Azure:
+1. Create a new resourcegroup.tf file.
 
+2. Search for resouce block in Copiolot and paste it in the new resource group file. Give the resource group name, location, tags.
+
+<img width="1495" height="890" alt="image" src="https://github.com/user-attachments/assets/8bfafd85-21a7-4250-b52b-840d9e68bee9" />
+
+3. Run command terraform plan.
+
+<img width="1844" height="950" alt="image" src="https://github.com/user-attachments/assets/83c60efa-3471-469f-a3b9-d3a354b144bd" />
+
+4. Now run Terraform apply.
+
+<img width="1791" height="953" alt="image" src="https://github.com/user-attachments/assets/14f30a95-ee80-4740-b76f-f27f95c6df89" />
+
+<img width="1905" height="848" alt="image" src="https://github.com/user-attachments/assets/e44da986-47bc-4a03-be0a-4cf302ae5c02" />
+
+<img width="1700" height="927" alt="image" src="https://github.com/user-attachments/assets/59a53fd5-e02f-4e8c-b36c-c87e5174b5a4" />
+
+<img width="1912" height="864" alt="image" src="https://github.com/user-attachments/assets/883a6def-61de-42c2-ba85-c563ae155e7b" />
+
+
+5. 
 
 
 
