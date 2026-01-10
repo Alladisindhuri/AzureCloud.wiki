@@ -1,8 +1,15 @@
-Create Terraforn tf file
+# Create Terraforn tf file
+
+1. Search for Azure terraform.tf code in google.
+
+2. Copy pase the code in azure-terraform.tf file and save it. Commit changes to Github.
+
+<img width="1024" height="782" alt="image" src="https://github.com/user-attachments/assets/ae20f260-8daf-40a4-8993-bc6e2d8cc23d" />
+
 
 Create Provider.tf file
 
-1. In VS Code, create provider.tf file. 
+1. In VS Code, create provider.tf file. Search for Provider.tf code in google. copay and paste in Provider.tf file.
 
 1. to get tenant_id, Go to Azure, Click on Navigational menu, click on Microsoft entra id. Now copy tenant_id and paste it in VS code against tenant_id.
 
