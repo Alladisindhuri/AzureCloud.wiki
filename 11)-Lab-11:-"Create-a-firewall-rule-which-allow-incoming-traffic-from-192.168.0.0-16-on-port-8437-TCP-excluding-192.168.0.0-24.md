@@ -63,12 +63,6 @@ We want:
 
 <img width="1868" height="871" alt="image" src="https://github.com/user-attachments/assets/e3569e25-8701-4517-ad5a-6af9da5ee5a9" />
 
-edit port(i.e from 8347 to 8437)
-
-<img width="1892" height="868" alt="image" src="https://github.com/user-attachments/assets/6b31e6f6-1f7d-4196-a090-6d72b09f4b1a" />
-
-<img width="1897" height="861" alt="image" src="https://github.com/user-attachments/assets/b46515cb-3be7-41b2-8a0a-56a18463f123" />
-
 
 6. Click on Settings. Now click on Inbound Security rules. click on Add.
 
@@ -81,5 +75,11 @@ edit port(i.e from 8347 to 8437)
 * Priority: 950
 
 <img width="1909" height="910" alt="image" src="https://github.com/user-attachments/assets/e1adb9bd-4274-48dc-8835-6984c79f2335" />
+
+edit port(i.e from 8347 to 8437)
+
+<img width="1892" height="868" alt="image" src="https://github.com/user-attachments/assets/6b31e6f6-1f7d-4196-a090-6d72b09f4b1a" />
+
+<img width="1897" height="861" alt="image" src="https://github.com/user-attachments/assets/b46515cb-3be7-41b2-8a0a-56a18463f123" />
 
 Note: By carefully selecting priority we have achieved the above requirement through Allow and Deny actions.
