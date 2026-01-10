@@ -11,6 +11,7 @@ We want:
 
 ## Deny 192.168.0.0/24 and give a higher Priority and allow 192.168.0.0/16 and give a lower priority. In Azure higher priority rule executes first which acheives our condition.
 
+### Deny 192.168.0.0/24 and give a higher Priority
 1.  Click on Navigational Menu/burger Menu
 2. Click on All Services
 3. Click on Networking.
@@ -24,12 +25,19 @@ We want:
 
 <img width="1868" height="871" alt="image" src="https://github.com/user-attachments/assets/e3569e25-8701-4517-ad5a-6af9da5ee5a9" />
 
+* edit the port(from 8347 to 8437)
+
+<img width="1905" height="851" alt="image" src="https://github.com/user-attachments/assets/37bddca0-50a0-4963-9cc2-c3282c6f139f" />
+
+
+
+
 6. Click on Settings. Now click on Inbound Security rules. click on Add.
 
 7. Now Select 
 * Source as Ip address
 * IP address Range: 192.168.0.0/24
-* Destination : Port 8347
+* Destination : Port 8437
 * Protocol : TCP
 * Action: Deny
 * Priority: 920
@@ -55,12 +63,19 @@ We want:
 
 <img width="1868" height="871" alt="image" src="https://github.com/user-attachments/assets/e3569e25-8701-4517-ad5a-6af9da5ee5a9" />
 
+edit port(i.e from 8347 to 8437)
+
+<img width="1892" height="868" alt="image" src="https://github.com/user-attachments/assets/6b31e6f6-1f7d-4196-a090-6d72b09f4b1a" />
+
+<img width="1897" height="861" alt="image" src="https://github.com/user-attachments/assets/b46515cb-3be7-41b2-8a0a-56a18463f123" />
+
+
 6. Click on Settings. Now click on Inbound Security rules. click on Add.
 
 7. Now Select 
 * Source as Ip address
 * IP address Range: 192.168.0.0/16
-* Destination : Port 8347
+* Destination : Port 8437
 * Protocol : TCP
 * Action: Allow
 * Priority: 950
