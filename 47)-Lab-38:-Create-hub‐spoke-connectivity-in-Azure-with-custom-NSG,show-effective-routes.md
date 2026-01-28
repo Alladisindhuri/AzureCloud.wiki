@@ -39,3 +39,22 @@ Create hub-spoke connectivity in Azure with custom NSG,show effective routes
 <img width="1906" height="873" alt="image" src="https://github.com/user-attachments/assets/f6587e9f-a434-4077-b654-cd072135b4c8" />
 
 2. Click on Add. 
+
+<img width="828" height="868" alt="image" src="https://github.com/user-attachments/assets/3ccd7bdc-ea27-4656-be41-7446e068c82b" />
+
+3. Click on Add.
+
+<img width="796" height="870" alt="image" src="https://github.com/user-attachments/assets/242722a4-30d7-44e1-98bb-8c7c74e051bf" />
+
+<img width="1915" height="865" alt="image" src="https://github.com/user-attachments/assets/904079a4-0734-46c2-9ec1-2589e524ea68" />
+
+<img width="1855" height="875" alt="image" src="https://github.com/user-attachments/assets/1a8143b7-339d-476a-bdfd-2bfdd7f9ff7c" />
+
+4. Hub to Skillup Peering
+
+<img width="663" height="856" alt="image" src="https://github.com/user-attachments/assets/be37cbd6-7311-4bf0-93d3-1d6756e2ee72" />
+
+<img width="1915" height="871" alt="image" src="https://github.com/user-attachments/assets/60c2bba9-1a50-4da1-bee6-2e73b2d6de76" />
+
+<img width="1905" height="865" alt="image" src="https://github.com/user-attachments/assets/5887bb9e-e1e9-47d0-b324-b1d0457d1517" />
+
