@@ -58,3 +58,15 @@ Create hub-spoke connectivity in Azure with custom NSG,show effective routes
 
 <img width="1905" height="865" alt="image" src="https://github.com/user-attachments/assets/5887bb9e-e1e9-47d0-b324-b1d0457d1517" />
 
+### Network Watcher
+
+<img width="609" height="551" alt="image" src="https://github.com/user-attachments/assets/3e976db2-c469-40df-b175-4a3b05747c1f" />
+
+## Connectivity
+
+1. In networking, Network watcher -> Network Diagnostic tools -> Connection Troubleshoot
+
+<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/466092eb-a39e-40ef-8716-a3c06fd304e7" />
+
+
+
