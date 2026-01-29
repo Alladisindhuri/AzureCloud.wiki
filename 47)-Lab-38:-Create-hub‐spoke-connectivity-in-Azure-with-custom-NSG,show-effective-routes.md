@@ -66,7 +66,34 @@ Create hub-spoke connectivity in Azure with custom NSG,show effective routes
 
 1. In networking, Network watcher -> Network Diagnostic tools -> Connection Troubleshoot
 
-<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/466092eb-a39e-40ef-8716-a3c06fd304e7" />
+
+<img width="1912" height="860" alt="image" src="https://github.com/user-attachments/assets/b1241739-8e15-4c0d-92f5-e56a50ad00e1" />
+
+
+2. Click on Run Diagnostics.
+
+Hub to Flip:
+
+<img width="1915" height="866" alt="image" src="https://github.com/user-attachments/assets/a3854ef6-1f6e-47d4-9096-ab7b240d9918" />
+
+<img width="1915" height="863" alt="image" src="https://github.com/user-attachments/assets/1660f75a-3f84-4f35-bafb-9046957203cb" />
+
+<img width="1919" height="761" alt="image" src="https://github.com/user-attachments/assets/c6a33d03-f14c-4f94-a93b-087675d77017" />
+
+<img width="1919" height="812" alt="image" src="https://github.com/user-attachments/assets/a1f7f730-ca7b-4ed8-94f7-dc52d2110727" />
+
+Hub to Skillup:
+
+<img width="1911" height="870" alt="image" src="https://github.com/user-attachments/assets/6d090563-2fad-4f0d-a838-bd50995a3d2e" />
+
+<img width="1907" height="839" alt="image" src="https://github.com/user-attachments/assets/9a04e0e4-b0af-4fe7-b024-571782ac5e30" />
+
+<img width="1910" height="869" alt="image" src="https://github.com/user-attachments/assets/91d83daa-2ccf-46de-a13c-7f592d91aa02" />
+
+
+For Hub to spoke through System route connection was successful.
+
+<img width="1915" height="876" alt="image" src="https://github.com/user-attachments/assets/cf153c15-b681-4571-9bd2-fc6c2ef80b71" />
 
 
 
