@@ -1,5 +1,27 @@
 # Create NVA in Hub
 
+## Enable IP forwarding in Huv-Server
+1.Click on Virtual Machines. 
+2. Click on VM which need to be act as NVA(here Hub-Server). Click on Networking. Click on Network settings. 
+
+<img width="1797" height="848" alt="image" src="https://github.com/user-attachments/assets/11fcfe76-a71d-40cc-9ec3-291552967ef0" />
+
+<img width="1896" height="868" alt="image" src="https://github.com/user-attachments/assets/585993d7-7943-4369-912c-dbce649f9004" />
+
+3. Click on Network interface. 
+
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/ff97787c-e6c5-4c5d-9156-b13f97054d4c" />
+
+4. Click on IP configurations.
+
+<img width="1530" height="872" alt="image" src="https://github.com/user-attachments/assets/e22d5706-bed8-4425-b8eb-d3690b09e862" />
+
+5. Click on Enable IP forwarding. Click on Apply.
+
+<img width="1549" height="872" alt="image" src="https://github.com/user-attachments/assets/f0535eba-1b40-4c3d-8619-2754ec9c25af" />
+
+## Configure the Hub-Server as NVA
+
 1. Create a VM in Hub.
 2. Open Putty and login with the Public Ip.
 
