@@ -19,3 +19,10 @@ Modules:
 5. Now declre them in the Variables.tf file in modules folder.
 
 <img width="1917" height="994" alt="image" src="https://github.com/user-attachments/assets/592f9224-0df7-44e8-b726-7999baebe314" />
+
+6. now go to flip_app. Open vcn.tf file in flip_app folder. Now in that give modules vcn. In that we need to define thee source and give path for module
+
+source = "./module"
+
+<img width="1757" height="982" alt="image" src="https://github.com/user-attachments/assets/e0910712-43db-4c08-b312-eb75836749c1" />
+
