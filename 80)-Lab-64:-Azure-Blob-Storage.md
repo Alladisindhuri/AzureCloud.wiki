@@ -91,6 +91,130 @@ We have created a service account user. Now we need to give access to storage ac
 <img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/b60e8de6-014e-4335-9954-fde434bfd2dd" />
 <img width="1899" height="822" alt="image" src="https://github.com/user-attachments/assets/019cc92c-e5e7-4867-8c07-9e222ddd6f55" />
 
-
+Application (Client ID): fbcb5358-e0ed-445a-8451-f84f8295b2b1
+Tenant ID: 3210b777-0356-4d87-9729-b3b6e2970c20
 Client Value: 4-38Q~NGtZEI0gSqzXk_ITSAvQmzJLQe6NqUpahj
 Secret: a87eff0e-d343-4d96-a812-335ca30ee055
+
+IAM permissions for SA account:
+1. Go to Storage accounts -> blob storage -> IAM access.
+
+<img width="1665" height="900" alt="image" src="https://github.com/user-attachments/assets/9d3ea365-43e3-4791-8038-5cef7a18baf4" />
+<img width="1633" height="806" alt="image" src="https://github.com/user-attachments/assets/c723f6cc-864f-4ccc-a449-afd51693a0c8" />
+
+2. Click on Add Role Assignment. Search for blob. Select required role like blob data owner.
+
+<img width="1919" height="779" alt="image" src="https://github.com/user-attachments/assets/1b5dc277-3460-448f-b933-eb89fe13897e" />
+ 
+3. Click on Next. Select User,group,member.
+<img width="1919" height="871" alt="image" src="https://github.com/user-attachments/assets/e717626a-0f2c-446c-94a9-c01f869bfe9c" />
+
+4. Search for the created user.Click on select. Click on next.
+
+<img width="1518" height="875" alt="image" src="https://github.com/user-attachments/assets/2879825e-70a5-4b65-89d0-4afb45a42f53" />
+
+5. Click on Review and Create.
+
+<img width="1589" height="751" alt="image" src="https://github.com/user-attachments/assets/4c613354-3a44-467a-8188-8f289a389379" />
+
+<img width="1843" height="810" alt="image" src="https://github.com/user-attachments/assets/99858ec1-8015-4894-a267-9a0d8ad6544e" />
+
+In Server:
+
+1. Login to server. Execute below commands to authenticate the user.
+
+Application (Client ID): fbcb5358-e0ed-445a-8451-f84f8295b2b1
+Tenant ID: 3210b777-0356-4d87-9729-b3b6e2970c20
+Client Value: 4-38Q~NGtZEI0gSqzXk_ITSAvQmzJLQe6NqUpahj
+Secret: a87eff0e-d343-4d96-a812-335ca30ee055
+
+az login --service-principal \
+  -u fbcb5358-e0ed-445a-8451-f84f8295b2b1 - Application client ID \
+  -p 4-38Q~NGtZEI0gSqzXk_ITSAvQmzJLQe6NqUpahj - Client Value\
+  --tenant 3210b777-0356-4d87-9729-b3b6e2970c20 - tenant ID
+```
+az login --service-principal \
+  -u fbcb5358-e0ed-445a-8451-f84f8295b2b1 \
+  -p 4-38Q~NGtZEI0gSqzXk_ITSAvQmzJLQe6NqUpahj \
+  --tenant 3210b777-0356-4d87-9729-b3b6e2970c20
+```
+
+<img width="678" height="445" alt="image" src="https://github.com/user-attachments/assets/0ac671f3-fffe-4484-8900-84fa6d6f18b3" />
+
+* Run below command to verify login
+```
+az account show 
+```
+<img width="992" height="801" alt="image" src="https://github.com/user-attachments/assets/fd5c0af5-e1c6-4f16-b02e-0f8c9dedfac6" />
+
+* Verify DNS resolves to Private endpoint.
+
+```
+nslookup flipblobstorage.blob.core.windows.net
+
+```
+
+<img width="1143" height="898" alt="image" src="https://github.com/user-attachments/assets/c4abe626-f297-4a97-8c66-04f9654d21ea" />
+
+<img width="1903" height="858" alt="image" src="https://github.com/user-attachments/assets/0a81d307-0dd6-46c0-8e64-f8bb106ba0ab" />
+
+* To see the list of blob containers
+
+```
+az storage container list --account-name flipblobstorage --auth-mode login
+
+```
+<img width="1117" height="80" alt="image" src="https://github.com/user-attachments/assets/da8b4d29-55ad-4786-ba07-17a792a1f52e" />
+
+As there are no containers created it is showing empty array.
+
+* Create container. Below are commands.
+```
+az storage container create \
+  --account-name flipblobstorage \
+  --name mycontainer \
+  --auth-mode login
+```
+
+<img width="1131" height="387" alt="image" src="https://github.com/user-attachments/assets/50b30724-6628-4526-b172-31fafd44f201" />
+
+* Create a test file and upload it,
+```
+echo "Hello from Private VM via Private Endpoint" > test.txt
+```
+<img width="917" height="154" alt="image" src="https://github.com/user-attachments/assets/8c93a92f-de7d-4f0b-ac75-ff359b77dda0" />
+
+* Upload to blob storage, use below command
+
+```
+az storage blob upload \
+  --account-name flipblobstorage \
+  --container-name mycontainer \
+  --name test.txt \
+  --file test.txt \
+  --auth-mode login
+```
+
+<img width="997" height="455" alt="image" src="https://github.com/user-attachments/assets/d4aa6708-8c17-4c26-a3ab-97c6e4c393f0" />
+
+* Download the file,
+```
+az storage blob download \
+  --account-name flipblobstorage \
+  --container-name mycontainer \
+  --name test.txt \
+  --file downloaded-downloadtest.txt \
+  --auth-mode login
+```
+
+<img width="1142" height="1021" alt="image" src="https://github.com/user-attachments/assets/461bc847-f477-428e-90d0-672012aeab61" />
+
+<img width="863" height="1021" alt="image" src="https://github.com/user-attachments/assets/9b8c3fe3-5dd2-4fd0-a613-6fcd0081937e" />
+
+* Now check in Console if the container is created and also file is uploaded.
+
+* Go to all services -> blob Storage ->go to the flipblobstorage -> Data Storage -> Containers.
+
+<img width="1874" height="820" alt="image" src="https://github.com/user-attachments/assets/7923d077-4de9-422e-bdf2-e1121d266ebb" />
+
+<img width="1855" height="797" alt="image" src="https://github.com/user-attachments/assets/04c59476-bd39-4ee2-956b-d55a6f02aa7a" />
