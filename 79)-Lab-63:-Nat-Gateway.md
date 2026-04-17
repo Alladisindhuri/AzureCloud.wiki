@@ -21,6 +21,9 @@ Then enter password when prompted.
 
 * It is not downloading/importing. 
 
+<img width="1894" height="326" alt="image" src="https://github.com/user-attachments/assets/cc05028a-4178-418b-88cb-7c51502ba7e9" />
+<img width="1873" height="275" alt="image" src="https://github.com/user-attachments/assets/864d1e53-bcd9-45d9-b3bf-874a78297325" />
+
 ## Steps to Create Nat Gateway
 1. Click on All Services. Click on Networking. Click on Nat Gateway.
 
@@ -56,3 +59,17 @@ Then enter password when prompted.
 <img width="1910" height="882" alt="image" src="https://github.com/user-attachments/assets/ff9c17e4-9d2f-4707-ab14-db52190e8cca" />
 
 8. Go to Virtual Networks. Open Flip_Vnet. Click on settings. Click on Subnets. Click on Flip_Subnet. In Security, In NAT Gateway, we can see Flip-NatGateway.
+
+<img width="1914" height="866" alt="image" src="https://github.com/user-attachments/assets/ab7c1484-6f72-4651-b991-94ce3bb7446b" />
+
+NSG Outbound:
+<img width="1915" height="854" alt="image" src="https://github.com/user-attachments/assets/a9cdc9de-b1e5-4b21-ad28-44b713e17ce5" />
+<img width="1919" height="222" alt="image" src="https://github.com/user-attachments/assets/a34c3fb2-83e3-4f49-b70c-885bdebbfcf5" />
+* Remove the Deny Rule and Run install commmand again
+
+<img width="1880" height="252" alt="image" src="https://github.com/user-attachments/assets/22da125a-bc7f-4e31-abb1-48f76b0f41bc" />
+
+<img width="1917" height="1000" alt="image" src="https://github.com/user-attachments/assets/4c758ef6-8dd5-48cb-ac90-5211a6c808b4" />
+
+* Nat Gateway is successfully working.
+
