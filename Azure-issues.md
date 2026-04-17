@@ -30,7 +30,7 @@ Then Checked Flip_NSG rules
 * AI suggested that because of Default AllowOutboundInternet rule is the culprit i can access internet.
 * Then I added a Deny rule at lower priority.
 
-<img width="1914" height="859" alt="image" src="https://github.com/user-attachments/assets/f65b582c-e1ec-4d90-ae66-df4889b9d6eb" />
+<img width="1895" height="867" alt="image" src="https://github.com/user-attachments/assets/4bc544ae-302a-42d4-a121-032e6d0c3e2b" />
 
 * Now I removed/uninstalled httpd and then again try to install it again.
 
