@@ -1,0 +1,51 @@
+Though NAT Gateway is not present I can see still the packages are downloading.
+No NAT Gateway:
+<img width="1581" height="841" alt="image" src="https://github.com/user-attachments/assets/38fec5fe-b999-4b19-a59e-f30cc74ee07d" />
+
+Even though there is no NAT gateway, still the server is accessing internet to install services.
+
+Issue 1: In Flip subnet Enable private subnet is not checked. So it May be using the default public Outbound Ip
+
+<img width="1912" height="859" alt="image" src="https://github.com/user-attachments/assets/a5886bd2-4ba3-4826-8399-bdbd6f0e5fd5" />
+Then I have enabled the checkbox.
+<img width="1915" height="852" alt="image" src="https://github.com/user-attachments/assets/e8db7c4c-a60d-451f-a7ea-eb76cdc046ed" />
+
+Still i can install httpd.
+
+Then i have checked Ip config 
+
+```
+curl ifconfig.me
+```
+Issue 2:
+It showed my hub server Ip.
+
+Then i checked if it is forwading IP.
+
+<img width="1392" height="681" alt="image" src="https://github.com/user-attachments/assets/ee815d8e-9c85-4cb2-be9b-9e203ca72c4f" />
+
+Then Checked Flip_NSG rules
+<img width="1897" height="850" alt="image" src="https://github.com/user-attachments/assets/0ed08a48-48c9-4332-af96-3520e8265b05" />
+
+* AI suggested that because of Default AllowOutboundInternet rule is the culprit i can access internet.
+* Then I added a Deny rule at lower priority.
+
+<img width="1914" height="859" alt="image" src="https://github.com/user-attachments/assets/f65b582c-e1ec-4d90-ae66-df4889b9d6eb" />
+
+* Now I removed/uninstalled httpd and then again try to install it again.
+
+<img width="1886" height="302" alt="image" src="https://github.com/user-attachments/assets/0aa78005-b189-4901-92fe-43001b9b7544" />
+
+* It failed.
+
+Testing:
+
+Lets uncheck the Enable private Ip checkbox and see if it can access internet now. Since NSG is denying it should not allow it.
+
+No NAT Gateway, but i have unchecked Enable private subnet. So this subnet can access default outbound Ip now.
+
+* Lets again install httpd
+
+<img width="1895" height="544" alt="image" src="https://github.com/user-attachments/assets/8f5cae7d-f708-4441-ae40-bdfdc445c09b" />
+
+Still unable to access it. 
