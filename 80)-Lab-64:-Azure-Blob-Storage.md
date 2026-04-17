@@ -50,4 +50,47 @@ sudo dnf install -y azure-cli
 
 <img width="844" height="867" alt="image" src="https://github.com/user-attachments/assets/1b32710b-63f5-456f-b697-0ffff876b854" />
 
+6. Click on Create.
 
+<img width="1907" height="574" alt="image" src="https://github.com/user-attachments/assets/28a12051-ec1d-49e9-bc4d-7b028636f1cd" />
+
+<img width="1915" height="752" alt="image" src="https://github.com/user-attachments/assets/b07fbc6e-cf8a-493e-91bf-d2e0edc67fe2" />
+
+Properties:
+
+<img width="1914" height="715" alt="image" src="https://github.com/user-attachments/assets/c5a6390e-ef7b-4a57-84f6-d5d78dd8fbd3" />
+
+DNS:
+
+<img width="1895" height="860" alt="image" src="https://github.com/user-attachments/assets/d1d86865-c98e-4783-80b5-31fe955456bc" />
+
+## Steps to create Service Account user creation for Blob Storage:
+
+1. Go to Microsoft Entra ID.
+
+2. Click on Default Directory -> Manage-> App Registrations
+
+<img width="1919" height="805" alt="image" src="https://github.com/user-attachments/assets/21885a58-b100-4dc0-8209-dd53828d93dd" />
+
+3. Click on New Registration. Fill name and select Single Tenant only.
+
+<img width="919" height="858" alt="image" src="https://github.com/user-attachments/assets/2ca1d362-d26a-44e9-9d4e-04dff06e752e" />
+
+4. Click on Register.
+
+<img width="1893" height="827" alt="image" src="https://github.com/user-attachments/assets/57e21462-2089-411e-8c7f-32411d87a8e8" />
+
+We have created a service account user. Now we need to give access to storage access to this user through policies.
+
+5. Click on Manage -> Certificates and secrets.
+
+<img width="1919" height="854" alt="image" src="https://github.com/user-attachments/assets/29ea6d27-4f34-44ec-9175-7b53afc6ea39" />
+
+6. Click on New Client Secret Id. Click on add.
+
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/b60e8de6-014e-4335-9954-fde434bfd2dd" />
+<img width="1899" height="822" alt="image" src="https://github.com/user-attachments/assets/019cc92c-e5e7-4867-8c07-9e222ddd6f55" />
+
+
+Client Value: 4-38Q~NGtZEI0gSqzXk_ITSAvQmzJLQe6NqUpahj
+Secret: a87eff0e-d343-4d96-a812-335ca30ee055
