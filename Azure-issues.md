@@ -49,3 +49,4 @@ No NAT Gateway, but i have unchecked Enable private subnet. So this subnet can a
 <img width="1895" height="544" alt="image" src="https://github.com/user-attachments/assets/8f5cae7d-f708-4441-ae40-bdfdc445c09b" />
 
 Still unable to access it. 
+<img width="1893" height="870" alt="image" src="https://github.com/user-attachments/assets/9ef9904e-d4eb-4186-ad12-2d698eec94fb" />
