@@ -24,10 +24,10 @@ Then i checked if it is forwading IP.
 
 <img width="1392" height="681" alt="image" src="https://github.com/user-attachments/assets/ee815d8e-9c85-4cb2-be9b-9e203ca72c4f" />
 
-Then Checked Flip_NSG rules
+Then Checked Flip_NSG rules 
 <img width="1897" height="850" alt="image" src="https://github.com/user-attachments/assets/0ed08a48-48c9-4332-af96-3520e8265b05" />
 
-* AI suggested that because of Default AllowOutboundInternet rule is the culprit i can access internet.
+* Somehow the server is accessing the internet, so lets deny internet so completely avoid options to allow traffic
 * Then I added a Deny rule at lower priority.
 
 <img width="1895" height="867" alt="image" src="https://github.com/user-attachments/assets/4bc544ae-302a-42d4-a121-032e6d0c3e2b" />
