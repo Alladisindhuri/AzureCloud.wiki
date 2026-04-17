@@ -43,4 +43,11 @@ sudo dnf install -y azure-cli
 5. Click on Private endpoint. Select Subscription, Resource Group, Location. Enter Name, Select Blob as Target Sub resource type, Select Virtual Network, Select Subnet.Select DNS as Yes. 
 
 <img width="1917" height="881" alt="image" src="https://github.com/user-attachments/assets/96249c2d-0154-4ff5-8bff-b36bc4446271" />
+
 <img width="1194" height="863" alt="image" src="https://github.com/user-attachments/assets/432bee12-122b-48e3-a1d9-d887d6eafee5" />
+
+<img width="1216" height="880" alt="image" src="https://github.com/user-attachments/assets/4bb6f88f-7721-4ab3-a35d-313f54046d09" />
+
+<img width="844" height="867" alt="image" src="https://github.com/user-attachments/assets/1b32710b-63f5-456f-b697-0ffff876b854" />
+
+
