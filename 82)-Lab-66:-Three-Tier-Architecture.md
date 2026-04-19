@@ -1,0 +1,61 @@
+# 3 Tier Architecture
+
+### Vnets
+
+* I have already two Vnets( hubVnet(actually should be in Hub subscription), FlipVnet(Flip Subscription), Since ours is not an enterprise edition we only have one subscription)).
+* In Hub_Vnet i already have bastion/HubServer VM to login into the flip app VM.
+
+* In Flip_Vnet, where we have to application resides. we do a three tier architecture setup.
+### Subnets
+* As part of three tier architecture, we need to create 3 subnets.
+1. Web Subnet
+2. App Subnet
+3. DB Subnet.
+
+* I already have a Flip_Subnet. I will consider this as my Flip_app_subnet.
+
+<img width="887" height="876" alt="image" src="https://github.com/user-attachments/assets/9a0b7209-b32f-48d1-839f-a37b8b125231" />
+
+* I will now create web_Subnet and DB_Subnet.
+
+<img width="1348" height="827" alt="image" src="https://github.com/user-attachments/assets/a546cbe1-2986-43ac-b3eb-3984c4862027" />
+
+<img width="1378" height="852" alt="image" src="https://github.com/user-attachments/assets/6a1a7d9a-2253-47b1-ad20-b04219d03814" />
+
+### NSGs
+
+* Hub_Public Subnet already has a NSG( Hub-Network-Security-Group
+
+<img width="1905" height="819" alt="image" src="https://github.com/user-attachments/assets/cfaf09c9-1a63-407d-81b9-d61dd29329cc" />
+
+<img width="1380" height="827" alt="image" src="https://github.com/user-attachments/assets/543df926-bf57-4b75-ad6d-3a5367fd804b" />
+
+* Flip_Subnet also has NSG attached.
+
+* Now create NSGs for Web and DB Subnet.
+
+<img width="952" height="869" alt="image" src="https://github.com/user-attachments/assets/40ac4c39-6bc0-4574-a109-276e67f12d6e" />
+
+<img width="866" height="851" alt="image" src="https://github.com/user-attachments/assets/28c51f0d-2c7f-4d1c-af78-599d88db1d59" />
+
+* Now attach the NSGs to Subnets.
+<img width="1372" height="822" alt="image" src="https://github.com/user-attachments/assets/7408f2fa-4141-4a33-9ac9-25aa82807ae1" />
+
+### Route Tables
+
+* For Flip_Subnet, Flip_App_RT is already created and attached.
+
+* Now lets create RT for Web_Subnet and DB Subnet.
+
+<img width="886" height="874" alt="image" src="https://github.com/user-attachments/assets/a0dab987-9f37-4a7a-8c4e-c0ac86ef8d2e" />
+
+<img width="822" height="614" alt="image" src="https://github.com/user-attachments/assets/2e05f090-b4d5-4b2b-8be6-d8500af819e0" />
+
+<img width="1919" height="722" alt="image" src="https://github.com/user-attachments/assets/d0514ebc-3139-46b2-8505-1e25e360ff2b" />
+
+* Associate These RTs to Subnets.
+
+<img width="1372" height="752" alt="image" src="https://github.com/user-attachments/assets/7b8822e9-350e-4f02-aab7-baa7244c9f41" />
+
+### Gateways
+
