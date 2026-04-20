@@ -53,9 +53,11 @@
 
 <img width="1919" height="722" alt="image" src="https://github.com/user-attachments/assets/d0514ebc-3139-46b2-8505-1e25e360ff2b" />
 
+<img width="1368" height="806" alt="image" src="https://github.com/user-attachments/assets/7b86b454-3b3f-4791-9530-de9d97185a09" />
+
+
 * Associate These RTs to Subnets.
 
 <img width="1372" height="752" alt="image" src="https://github.com/user-attachments/assets/7b8822e9-350e-4f02-aab7-baa7244c9f41" />
 
-### Gateways
 
