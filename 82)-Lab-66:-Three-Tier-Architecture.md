@@ -41,6 +41,17 @@
 * Now attach the NSGs to Subnets.
 <img width="1372" height="822" alt="image" src="https://github.com/user-attachments/assets/7408f2fa-4141-4a33-9ac9-25aa82807ae1" />
 
+NSGs Rules:
+<img width="1368" height="806" alt="image" src="https://github.com/user-attachments/assets/7b86b454-3b3f-4791-9530-de9d97185a09" />
+
+<img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/a13ea0c0-2b03-4f5f-9cb6-4319cd68b8fa" />
+
+<img width="1912" height="873" alt="image" src="https://github.com/user-attachments/assets/9a84fb3b-e9b2-441b-8184-0cdaa84814b0" />
+
+<img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/3b5dfb23-d8c8-47af-aef7-51b60bd19c86" />
+
+We have added appropriate NSG rules for all Subnets.
+
 ### Route Tables
 
 * For Flip_Subnet, Flip_App_RT is already created and attached.
@@ -53,11 +64,9 @@
 
 <img width="1919" height="722" alt="image" src="https://github.com/user-attachments/assets/d0514ebc-3139-46b2-8505-1e25e360ff2b" />
 
-<img width="1368" height="806" alt="image" src="https://github.com/user-attachments/assets/7b86b454-3b3f-4791-9530-de9d97185a09" />
-
-
 * Associate These RTs to Subnets.
 
 <img width="1372" height="752" alt="image" src="https://github.com/user-attachments/assets/7b8822e9-350e-4f02-aab7-baa7244c9f41" />
+
 
 
