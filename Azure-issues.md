@@ -50,3 +50,19 @@ No NAT Gateway, but i have unchecked Enable private subnet. So this subnet can a
 
 Still unable to access it. 
 <img width="1893" height="870" alt="image" src="https://github.com/user-attachments/assets/9ef9904e-d4eb-4186-ad12-2d698eec94fb" />
+
+
+Azure Host finger print issue: created and deletd a vm again created a spoke vm but same private ip. Now this has a different fingerprint and the host saved old VM finger print. issue not allowing to login.
+
+<img width="793" height="513" alt="image" src="https://github.com/user-attachments/assets/eed67f6e-fbcb-4e56-ae6a-567f78258aff" />
+
+<img width="663" height="216" alt="image" src="https://github.com/user-attachments/assets/1e32ae6a-ec3f-4a86-9760-2d9a07a0456e" />
+
+exeucte the command and delete the fingerprint.
+```
+vi ~/.ssh/known_hosts
+```
+<img width="1209" height="775" alt="image" src="https://github.com/user-attachments/assets/6cb6d942-d266-42fe-8b37-77d99c9bac96" />
+
+Successfully logged into the VM.
+
