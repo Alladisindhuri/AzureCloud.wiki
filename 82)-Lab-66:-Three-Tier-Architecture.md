@@ -92,5 +92,46 @@ We have added appropriate NSG rules for all Subnets.
 
 <img width="1735" height="878" alt="image" src="https://github.com/user-attachments/assets/042bcaea-8887-4242-a3f7-d188a4097557" />
 
+<img width="1915" height="779" alt="image" src="https://github.com/user-attachments/assets/e66c2164-6ca9-4686-9089-efde47ad2f6d" />
+
+4. Click on Backend. Click on Add a Backend Pool.
+
+<img width="1917" height="870" alt="image" src="https://github.com/user-attachments/assets/5fecd749-3d3c-440b-9bd3-d7641dad83e9" />
+
+5. Click on Add.
+
+<img width="1919" height="497" alt="image" src="https://github.com/user-attachments/assets/8c3d126a-c2aa-4c06-b99d-c42c3720aa1e" />
+
+6. Click on Configuration.
+
+<img width="1905" height="851" alt="image" src="https://github.com/user-attachments/assets/17211488-ed0b-466c-97ba-55735134ab73" />
+
+7. Click on Add Routing Rule.
+
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/e049e001-eb77-412a-a1c4-a40eeb6bbbfc" />
+
+8. Click on Backend Targets. Select Backend Targets.
+
+9. Click on Add new in Backend Settings. 
+
+<img width="796" height="831" alt="image" src="https://github.com/user-attachments/assets/58b8c92f-603f-4335-a086-c9f92b3e742f" />
+
+10. Click on ADD
+
+<img width="1916" height="869" alt="image" src="https://github.com/user-attachments/assets/7d9f0f10-7fc5-49bc-a546-eceba0e4ebe0" />
+
+11. Click on Add.
+
+<img width="1919" height="759" alt="image" src="https://github.com/user-attachments/assets/9b9d8e4c-0f67-4973-bfee-3717f40a7d8f" />
+
+12. Add Tags and click on Review and Create.
+
+<img width="881" height="858" alt="image" src="https://github.com/user-attachments/assets/35e413d3-b85a-4a71-8e4b-a2ebd852da6e" />
+
+13. Click on Create.
+
+
+
+
 
 
