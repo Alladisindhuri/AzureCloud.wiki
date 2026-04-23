@@ -130,6 +130,20 @@ We have added appropriate NSG rules for all Subnets.
 
 13. Click on Create.
 
+<img width="1719" height="839" alt="image" src="https://github.com/user-attachments/assets/9dd51552-6116-45a0-b8aa-c5a320532acc" />
+
+14. Click on Monitoring. Click on Backend Health.
+
+<img width="1853" height="839" alt="image" src="https://github.com/user-attachments/assets/0ce47709-e8a9-4b5b-92cd-49f5b20a5267" />
+
+15. Click on Troubleshoot. Run diagnostics.
+<img width="1367" height="854" alt="image" src="https://github.com/user-attachments/assets/bb1ee8ef-24da-4f58-95a3-2572eb06273c" />
+<img width="1104" height="294" alt="image" src="https://github.com/user-attachments/assets/ebceacc6-b897-4aec-8a26-75af19aafeab" />
+<img width="1911" height="881" alt="image" src="https://github.com/user-attachments/assets/f68c18c0-d818-4272-8c1c-f557f30a5cc4" />
+<img width="1784" height="727" alt="image" src="https://github.com/user-attachments/assets/a2930227-657c-4f27-b8c9-8d503b728b3a" />
+
+16. Check the firewall of the instance.
+
 
 
 
