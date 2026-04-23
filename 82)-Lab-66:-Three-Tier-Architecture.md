@@ -69,4 +69,28 @@ We have added appropriate NSG rules for all Subnets.
 <img width="1372" height="752" alt="image" src="https://github.com/user-attachments/assets/7b8822e9-350e-4f02-aab7-baa7244c9f41" />
 
 
+## Install the Application server
+
+1. Login to Bastion server and jump to the App server.
+2. Install application in VM.
+<img width="655" height="222" alt="image" src="https://github.com/user-attachments/assets/8c02ffb9-2e32-42df-8085-381358d749df" />
+
+## Create Application Gateway
+1. Click on All Services. Search for Application Gateways.
+
+<img width="1896" height="873" alt="image" src="https://github.com/user-attachments/assets/98b61dc2-f2e9-4677-b1c3-6b4c79c15c17" />
+
+2. Select Application Gateways in Loadbalancers and Click on Create.
+
+<img width="1896" height="872" alt="image" src="https://github.com/user-attachments/assets/b34e3c0d-30a0-4da6-b3d9-231cf9b33e0a" />
+
+<img width="1541" height="732" alt="image" src="https://github.com/user-attachments/assets/86400535-d71d-45b8-9109-6e02473b6511" />
+
+3. Select Resource Group, Select Tier as standard.
+
+<img width="1896" height="861" alt="image" src="https://github.com/user-attachments/assets/13831ae3-3a6d-47bd-854f-95f7df3a97bd" />
+
+<img width="1735" height="878" alt="image" src="https://github.com/user-attachments/assets/042bcaea-8887-4242-a3f7-d188a4097557" />
+
+
 
