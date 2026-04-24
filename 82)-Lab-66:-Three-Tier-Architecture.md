@@ -131,21 +131,78 @@ We have added appropriate NSG rules for all Subnets.
 13. Click on Create.
 
 <img width="1719" height="839" alt="image" src="https://github.com/user-attachments/assets/9dd51552-6116-45a0-b8aa-c5a320532acc" />
+Open the public IP of Loadbalancer in browser. Error Bad Gateway.
+<img width="1919" height="732" alt="image" src="https://github.com/user-attachments/assets/dff2f653-b99b-4389-ba9d-fcef74a02c51" />
+
 
 14. Click on Monitoring. Click on Backend Health.
 
 <img width="1853" height="839" alt="image" src="https://github.com/user-attachments/assets/0ce47709-e8a9-4b5b-92cd-49f5b20a5267" />
 
 15. Click on Troubleshoot. Run diagnostics.
+
 <img width="1367" height="854" alt="image" src="https://github.com/user-attachments/assets/bb1ee8ef-24da-4f58-95a3-2572eb06273c" />
 <img width="1104" height="294" alt="image" src="https://github.com/user-attachments/assets/ebceacc6-b897-4aec-8a26-75af19aafeab" />
 <img width="1911" height="881" alt="image" src="https://github.com/user-attachments/assets/f68c18c0-d818-4272-8c1c-f557f30a5cc4" />
 <img width="1784" height="727" alt="image" src="https://github.com/user-attachments/assets/a2930227-657c-4f27-b8c9-8d503b728b3a" />
 
-16. Check the firewall of the instance.
+
+16. Network Diagnostic Tool
+Source: VM to Loadbalancer IP
+<img width="1548" height="783" alt="image" src="https://github.com/user-attachments/assets/d806908e-7744-4852-9bcd-8933933f4d8e" />
+<img width="1919" height="820" alt="image" src="https://github.com/user-attachments/assets/0db21bd3-6546-418e-8dd5-d5f3ce1bb4b7" />
+<img width="1918" height="672" alt="image" src="https://github.com/user-attachments/assets/3ee3e2f2-5a53-43f9-a65e-10dae04543e6" />
+
+Source: Application Gateway to Destination: VM(Flip Server)
+<img width="1241" height="847" alt="image" src="https://github.com/user-attachments/assets/079f2240-022c-4395-a5c3-74e75dd93b68" />
+<img width="1284" height="868" alt="image" src="https://github.com/user-attachments/assets/d2b59971-e042-4fac-8d74-0738a810c4fe" />
+<img width="1895" height="856" alt="image" src="https://github.com/user-attachments/assets/83cee7cb-9643-44c2-b07e-fd62bc55ea9e" />
+
+Packet Capture:
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/d0e5924e-bc10-44f9-be73-3aaa1ced543a" />
+
+<img width="1915" height="622" alt="image" src="https://github.com/user-attachments/assets/10d16f92-fa7b-4e6b-af77-b62c745de871" />
 
 
+17. Check the firewall of the instance.
+
+<img width="598" height="318" alt="image" src="https://github.com/user-attachments/assets/9e43155b-c0ac-4be7-933a-39d711219e60" />
+
+<img width="841" height="440" alt="image" src="https://github.com/user-attachments/assets/1cb6b1ac-a0cb-4d95-b8fb-eb6063fb38a9" />
+
+<img width="569" height="356" alt="image" src="https://github.com/user-attachments/assets/5a07137f-e5a9-4897-a697-a1e1ec70fc7c" />
+
+18. Now again reload the App url.
+
+<img width="1844" height="947" alt="image" src="https://github.com/user-attachments/assets/d24a2287-b808-4ded-bafa-a43f0e5dbe21" />
+
+19. Again Check the Backend.
+
+<img width="1919" height="734" alt="image" src="https://github.com/user-attachments/assets/1ac903b7-1850-4e73-b90d-70a7511fb023" />
+
+20. Click on Monitoring. Click on Insights.
+
+<img width="1880" height="865" alt="image" src="https://github.com/user-attachments/assets/2c0ce7c5-f41c-476f-aca4-ac931835148b" />
 
 
+## Health Probe
+
+* In Application Gateway. Click on Settings-> Click on Health Probe.
+
+<img width="1861" height="842" alt="image" src="https://github.com/user-attachments/assets/645f3795-6f19-4788-9dcf-e0200c5a8b5a" />
+
+<img width="1876" height="876" alt="image" src="https://github.com/user-attachments/assets/20f13faf-e700-4892-b5cc-c3d8cd10a3dc" />
+
+<img width="1919" height="859" alt="image" src="https://github.com/user-attachments/assets/75b8ba13-e5c7-49c8-93ce-22cab1e039a6" />
+
+<img width="1912" height="689" alt="image" src="https://github.com/user-attachments/assets/5cba6500-a7c5-4032-814b-2e17492724db" />
+
+* Verify if it is added to the Backend Setting
+
+<img width="1915" height="874" alt="image" src="https://github.com/user-attachments/assets/644029e2-056c-477a-a026-c1d850d692ce" />
+
+* Cookie Based Affinity
+
+<img width="1903" height="875" alt="image" src="https://github.com/user-attachments/assets/5c855094-9355-4f26-bde0-26fa4c60f059" />
 
 
